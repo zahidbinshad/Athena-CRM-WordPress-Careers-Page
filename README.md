@@ -137,7 +137,7 @@ Resume upload is optional. Supported formats: PDF, DOC, DOCX, TXT, and common im
 
 For issues with the snippet itself, open a GitHub Issue in this repository.
 
-For Athena CRM account or API questions, contact [support@athenacrm.io](mailto:info@athenacrm.io) or visit [athenacrm.io](https://athenacrm.io).
+For Athena CRM account or API questions, contact [info@athenacrm.io](mailto:info@athenacrm.io) or visit [athenacrm.io](https://athenacrm.io).
 
 ---
 
