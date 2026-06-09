@@ -17,8 +17,8 @@
 // ============================================================
 //  CONFIGURATION - EDIT THESE TWO VALUES ONLY
 // ============================================================
-define('ATHENA_API_KEY', 'c1cf3e67-b774-509e-9e69-090b4afe4ea6'); // <-- YOUR API KEY HERE
-define('ATHENA_TENANT',  'athena-crm');                           // <-- YOUR TENANT/ORG HANDLE HERE
+define('ATHENA_API_KEY', 'YOUR API KEY HERE'); // <-- YOUR API KEY HERE
+define('ATHENA_TENANT',  'OUR TENANT/ORG HANDLE HERE');   // <-- YOUR TENANT/ORG HANDLE HERE
 // ============================================================
 
 add_shortcode('athena_careers', 'athena_render_careers_page');
