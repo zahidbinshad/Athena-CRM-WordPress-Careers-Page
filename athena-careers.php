@@ -679,7 +679,7 @@ button{font-family:inherit;cursor:pointer;}
   /* ============================================================
      CONFIG — Athena CRM live endpoint.
      ============================================================ */
-  const API_BASE  = 'https://dev.api.athenacrm.io';
+  const API_BASE  = 'https://api.athenacrm.io';
   const API_KEY   = '<?php echo esc_js(ATHENA_API_KEY); ?>';
   const TENANT    = '<?php echo esc_js(ATHENA_TENANT); ?>';
   const HEADERS   = { 'x-api-key':API_KEY, 'x-tenant':TENANT, 'Content-Type':'application/json' };
